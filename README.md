@@ -1,5 +1,7 @@
 # WebLoom Engine
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-webloomhq-engine-7fa1cc42/badge.svg)](https://www.tensorblock.co/mcp/servers/github-webloomhq-engine-7fa1cc42)
+
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE) [![MCP](https://img.shields.io/badge/MCP-stdio-green)](https://modelcontextprotocol.io) [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org)
 
 **The browser MCP for agents that have to act as you on hard sites.** WebLoom drives your own logged-in Chrome over the Chrome DevTools Protocol, remembers each site in Threads, and gets through the editors and uploads that break generic automation. Open source (MIT), engine for the [WebLoom marketplace](https://webloom.run/threads).
